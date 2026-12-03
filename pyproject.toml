@@ -1,0 +1,8 @@
+[project]
+name = "nonebot-dot-bridge"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["nonebot2[fastapi,httpx,websockets]>=2.5,<3", "nonebot-adapter-onebot>=2.4,<3", "certifi"]
+
+[tool.uv]
+package = false
